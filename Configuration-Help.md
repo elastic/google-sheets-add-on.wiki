@@ -1,5 +1,8 @@
 This page is meant to guide you through configuring the Spreadsheet to Elasticsearch Sheets Add On.
 
+### 0. Create an Elasticsearch cluster
+If you already have an external Elasticsearch cluster that you want to use, you can skip to the next section. This entire add-on assumes that you want to push data from your current spreadsheet into an Elasticsearch cluster. If you need a cluster, the easiest way to get one with a free trial is from [Elastic](https://www.elastic.co/found). All you need is an email address to get started. This add on will work with any externally accessible Elasticsearch cluster.
+
 ### 1. Testing your connection
 Before you can push data to your cluster, you need to verify that the add on can connect to it. To do this, you will need to provide the connection details in the form of host, port, and the authentication credentials if needed.
 
